@@ -23,8 +23,8 @@ paid reward available,付费内容
 animated,アニメーション
 traditional media,アナログ
 copyright request,著作権リクエスト
-skeb commission,マブラヴSkeb部
 md5 mismatch,MD5ミスマッチ
+skeb commission,マブラヴSkeb部
 lowres,ローレス
 third-party source,搬运
 second-party source,来源:约稿方
@@ -47,34 +47,34 @@ painting (medium),絵の具
 self-upload,セルフアップロード
 textless version,文字なし差分
 inactive account,非アクティブアカウント
-third-party edit,二改
 photo (medium),照片
+third-party edit,二改
 jpeg artifacts,JPEGアーティファクト
 animated gif,GIFアニメ
 pixel-perfect duplicate,ピクセルに最適な複製
-dated commentary,日付の解説
 bad tumblr id,悪いTumblr ID
+dated commentary,日付の解説
 derivative work,パクリ
 bad source,悪いソース
 unfinished,ボツ
 looping animation,ぬるぬる動く
 partially translated,部分的に翻訳されています
 watercolor (medium),すいさい
-check commentary,检查解说翻译
 ugoira,うごイラ
+check commentary,检查解说翻译
 ai-generated,AIねこみみ部
 marker (medium),コピック
 tall image,縦長
-paid reward,有料の報酬
 alt text,altテキスト
+paid reward,有料の報酬
 source smaller,ソースが小さくなります
 promotional art,宣伝絵
 cropped,抠图
 making-of available,メイキング
 anime screenshot,动画截图
 audible music,可聴音楽
+commissioner upload,约稿人上传
 painttool sai (medium),ペイントツールSAI
-commissioner upload,约稿展示台
 source larger,ソースが大きくなります
 clip studio paint (medium),クリスタ
 graphite (medium),シャープペンシル
@@ -88,13 +88,13 @@ imageboard desourced,イメージボードが脱却されました
 official artist extra,本家
 colorized,塗ってみた
 novel illustration,ライトノベル
+ai-assisted,AI+手書き
 bad deviantart id,悪いdeviantArt id
 patreon reward,パトレオン報酬
-ai-assisted,AI+手書き
 off-topic,オフトピック
+procreate (medium),プロクリエイト
 has bad revision,改訂が悪い
 concept art,コンセプトアート
-procreate (medium),プロクリエイト
 clothing request,衣類のリクエスト
 colored pencil (medium),色鉛筆
 magazine scan,雑誌スキャン
@@ -107,19 +107,19 @@ spanish commentary,スペイン語の解説
 making-of,タイムラプス
 voice drama available,ボイスドラマ
 bad nicoseiga id,悪いnicoseiga id
+scan artifacts,アーティファクトをスキャンします
 mixed media,混合メディア
-screenshot,スクリーンショット
+screenshot,截图
 screenshot redraw,スクリーンキャップの再描画
+tagme,私をタグして
 artbook,画集
 flower request,フラワーリクエスト
-tagme,私をタグして
-pixiv sample,pixivサンプル
 english audio,英語の音声
-check copyright,著作権を確認してください
 fan request,リクエスト
+check copyright,著作権を確認してください
+pixiv sample,pixivサンプル
 blender (medium),ブレンダー（中）
 alternate language,正規翻訳版
-scan artifacts,アーティファクトをスキャンします
 live2d,Live2d
 fanbox reward,ファンボックスの報酬
 annotated,注釈
@@ -128,9 +128,9 @@ has censored revision,検閲された改訂があります
 check artist,アーティストをチェックしてください
 redrawn,セルフリメイク
 stitched,ステッチ
-key visual,キービジュアル
-thai commentary,タイの解説
 guest art,応援イラスト
+thai commentary,タイの解説
+key visual,キービジュアル
 check character,文字を確認してください
 paint.net (medium),paint.net（中）
 upscaled,Upscaled
@@ -143,15 +143,15 @@ food request,フードリクエスト
 bad bcy id,悪いbcy id
 bad drawr id,悪いdrawr id
 archived source,アーカイブソース
-wide image,横長
 russian commentary,ロシアの解説
-millipen (medium),ミリペン
+wide image,横長
 weapon request,武器のリクエスト
+millipen (medium),ミリペン
 nude filter,剥ぎコラ
 unconventional media,型破りなメディア
 has downscaled revision,改訂版がダウンしています
-gimp (medium),GIMP（中）
 ibispaint (medium),アイビスペイント
+gimp (medium),GIMP（中）
 cosplay photo,コスプレイヤ
 alpha transparency,アルファ透明性
 vector trace,ベクトルトレース
@@ -160,8 +160,8 @@ lossy-lossless,損失のない
 oil painting (medium),油絵
 commentary typo,解説タイプミス
 art study,習作
-nib pen (medium),つけペン
 engrish commentary,刻印解説
+nib pen (medium),つけペン
 third-party watermark,サードパーティの透かし
 album cover redraw,ジャケパロ
 decensored,ディレクレッド
@@ -176,28 +176,28 @@ paint chat (medium),絵ちゃ
 end card,エンドカード
 detexted,剥離しました
 aliasing,エイリアシング
-headwear request,帽子のリクエスト
 microsoft paint (medium),MSペイント
-bad nijie id,悪いnijie id
+headwear request,帽子のリクエスト
 annotation request,注釈リクエスト
+bad nijie id,悪いnijie id
 flash,閃光
 mikumikudance (medium),Mikumikudance（中）
-24-hour relay,24h接力
 source mismatch,ソースの不一致
-psd available,PSDが利用可能
+24-hour relay,24h接力
 adoptable,出设
+psd available,PSDが利用可能
 ballpoint pen (medium),ボールペン
+story in commentary,キャプション芸
 music video,ミュージック・ビデオ
 fantia reward,ファンタの報酬
-bad instagram id,悪いInstagram ID
 bad weibo id,悪いweibo id
-story in commentary,キャプション芸
+bad instagram id,悪いInstagram ID
 audible internal cumshot,可聴内部累積
 ink (medium),インク（中）
 bad poipiku id,悪いpoipiku id
 60+fps,60+fps
-bad fanbox id,悪いファンボックスID
 french commentary,フランスの解説
+bad fanbox id,悪いファンボックスID
 countdown illustration,カウントダウンイラスト
 object request,オブジェクトリクエスト
 pdf available,PDF利用可能
@@ -206,8 +206,8 @@ krita (medium),クリタ（中）
 watercolor pencil (medium),水彩色鉛筆
 calligraphy brush (medium),筆ペン
 enty reward,魅力的な報酬
-waifu2x,waifu2x
 epilepsy warning,パカパカ演出
+waifu2x,waifu2x
 indonesian commentary,インドネシアの解説
 origins,全てはここから始まった
 tumblr sample,Tumblrサンプル
@@ -224,16 +224,16 @@ parody request,パロディリクエスト
 corrupted metadata,破損したメタデータ
 contest winner,コンテストの勝者
 reverse translation,逆翻訳
+official art redraw,公式絵を元に自分絵で描くタグ
 bad yandere id,悪いヤンデレID
 e-hentai sample,e-Hentaiサンプル
-official art redraw,公式絵を元に自分絵で描くタグ
 artstation sample,アートステーションサンプル
 partially annotated,部分的に注釈が付けられました
 deviantart sample,DeviantArtサンプル
 papercraft (medium),ペーパークラフト（中程度）
-tegaki draw and tweet,テガキは描画とツイートを描きます
 hairstyle request,ヘアスタイルのリクエスト
 german commentary,ドイツの解説
+tegaki draw and tweet,テガキは描画とツイートを描きます
 rotated,回転
 vietnamese commentary,ベトナムの解説
 exif rotation,exif回転
@@ -246,18 +246,18 @@ animal request,動物のリクエスト
 medium request,中程度のリクエスト
 corrupted file,破損したファイル
 animated png,アニメーションpng
-emofuri,えもふり
 plant request,植物のリクエスト
+emofuri,えもふり
 bird request,鳥のリクエスト
 magazine request,雑誌のリクエスト
+ai-generated background,AI生成背景
 collage (medium),コラージュ
 has watermarked revision,透かし式の改訂があります
 zbrush (medium),Zbrush（中）
 flower stand art,フラスタイラスト
-ai-generated background,AI生成背景
 color ink (medium),カラーインク
-ugoira conversion,ウゴイラ変換
 masking tape (medium),マスキングテープ
+ugoira conversion,ウゴイラ変換
 gouache (medium),ガッシュ
 italian commentary,イタリアの解説
 app filter,ガラスエフェクト
@@ -265,9 +265,9 @@ reversed,逆
 non-repeating animation,非回復アニメーション
 bad pawoo id,悪いPawoo ID
 lossless-lossy,ロスレス損失
+color halftone,カラーハーフトーン
 medibang paint (medium),メディバンペイント
 character counter request,文字カウンターリクエスト
-color halftone,カラーハーフトーン
 mecha request,メカリクエスト
 has cropped revision,修正をトリミングしました
 roulette animation,ルーレットGIF
@@ -278,23 +278,23 @@ custom maid 3d 2,カスタムメイド3D2
 download link,ダウンロードリンク
 gumroad reward,ガムロード報酬
 reference request,参照リクエスト
+acrylic stand (medium),アクリルスタンド(媒体)
 check source,ソースを確認してください
 song request,歌のリクエスト
 hair ornament request,髪の飾りリクエスト
 nai diffusion,nai拡散
-acrylic stand (medium),アクリルスタンド(媒体)
 gesture request,ジェスチャーリクエスト
 autodesk 3ds max (medium),Autodesk 3DS Max（Medium）
-bad tinami id,悪いティナミID
 recolored,再び復活しました
+bad tinami id,悪いティナミID
 bad aspect ratio,悪いアスペクト比
 bad newgrounds id,悪いnewgrounds id
 flash game,フラッシュゲーム
 fixed,修理済み
 zip available,zipが利用可能
-style request,スタイルリクエスト
 animal ear request,動物の耳のリクエスト
 color banding,カラーバンド
+style request,スタイルリクエスト
 bleed through,裏写り
 neckwear request,ネックウェアのリクエスト
 paper cutout (medium),切り絵
@@ -311,30 +311,30 @@ crayon (medium),クレヨン
 color issue,色の問題
 rotoscoping,ロトスコープ
 kisekae,着せ替え
-model kit (medium),ガンプラ
 twitter banner,Twitterバナー
+model kit (medium),ガンプラ
 stop motion animation,コマ撮り
-brush (medium),ブラシ（中）
 animatic,アニマティック
+brush (medium),ブラシ（中）
 poorly translated,翻訳が不十分です
 has lossy revision,損失のある改訂があります
 avatar generator,アバタージェネレーター
-vrchat (medium),VRチャット
 huashijie (medium),画世界
+vrchat (medium),VRチャット
 bad e-hentai id,悪いe-Hentai ID
 3d custom girl,3Dカスタム少女
+binding discoloration,結合変色
 reference photo,参照写真
 airbrush (medium),エアブラシ（中）
-binding discoloration,結合変色
 charcoal (medium),木炭（中）
 print (medium),印刷（中）
 fake translation,偽の翻訳
 coloring page,塗り絵
 exif thumbnail surprise,サムネイルのサプライズをexif
-webp-to-png conversion,WebPからPNGへの変換
 clay (medium),软陶
-bad google+ id,悪いGoogle+ ID
 environment study,背景練習
+webp-to-png conversion,WebPからPNGへの変換
+bad google+ id,悪いGoogle+ ID
 bad cghub id,悪いCGHUB ID
 felt (medium),羊毛フェルト
 latte art (medium),ラテアート
@@ -344,9 +344,10 @@ wallpaper forced,壁紙が強制されました
 noise reduction,ノイズ減少
 fantia commission,ファンタ委員会
 reference work request,参照作業リクエスト
-drawcrowd sample,DrawCrowdサンプル
 scan dust,ほこりをスキャンします
+drawcrowd sample,DrawCrowdサンプル
 unity (medium),ユニティ
 konachan sample,コナチャンのサンプル
 aircraft request,航空機のリクエスト
 amigurumi (medium),編みぐるみ
+jinriki utau,UTAU式人力
