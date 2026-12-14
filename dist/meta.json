@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-07T13:14:03Z",
-  "tag_count_total": 188849,
-  "translated_count_total": 127876,
-  "translated_ratio": 0.6771,
+  "generated_at": "2026-12-14T19:07:53Z",
+  "tag_count_total": 189011,
+  "translated_count_total": 127896,
+  "translated_ratio": 0.6767,
   "by_category": {
-    "general": 37835,
+    "general": 37945,
     "artists": 50000,
-    "copyrights": 20402,
+    "copyrights": 20453,
     "characters": 80000,
-    "meta": 612
+    "meta": 613
   },
   "translated_by_category": {
-    "general": 25743,
-    "artists": 28225,
-    "copyrights": 15505,
-    "characters": 58049,
+    "general": 25773,
+    "artists": 28178,
+    "copyrights": 15539,
+    "characters": 58052,
     "meta": 354
   },
   "translation_sources": [
@@ -30,9 +30,9 @@
     }
   ],
   "ja_source_counts": {
-    "wiki": 83200,
-    "csv": 44676,
-    "none": 60973
+    "wiki": 83297,
+    "csv": 44599,
+    "none": 61115
   },
   "wiki_other_names_used": true
 }
